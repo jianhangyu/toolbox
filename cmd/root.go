@@ -1,7 +1,3 @@
-/*
-Copyright © 2025 NAME HERE <EMAIL ADDRESS>
-
-*/
 package cmd
 
 import (
@@ -12,6 +8,7 @@ import (
 	"github.com/spf13/viper"
 	"github.com/jianhangyu/toolbox/cmd/info"
 	"github.com/jianhangyu/toolbox/cmd/net"
+	"github.com/jianhangyu/toolbox/cmd/vault"
 )
 
 var cfgFile string
@@ -44,7 +41,7 @@ func init() {
 	cobra.OnInitialize(initConfig)
 
 	// add my subcommands
-	rootCmd.AddCommand(info.InfoCmd, net.NetCmd)
+	rootCmd.AddCommand(info.InfoCmd, net.NetCmd, vault.VaultCmd)
 
 	// Here you will define your flags and configuration settings.
 	// Cobra supports persistent flags, which, if defined here,
